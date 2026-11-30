@@ -191,18 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Nov 24 · 10:30 a.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will chair the Cabinet meeting.",
-    "state": "done"
-   },
-   {
-    "when": "Nov 24 · 7:30 p.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will attend and deliver remarks at the 2026 Equal Voice Gala.",
-    "state": "done"
-   },
-   {
     "when": "Nov 25 · 10:00 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus meeting.",
@@ -237,18 +225,24 @@
     "where": "Yellowknife, Northwest Territories",
     "what": "The Prime Minister will announce a major new initiative that will connect and transform Canada’s North. He will be joined by the Premier of the Northwest Territories, R.J. Simpson.",
     "state": "done"
+   },
+   {
+    "when": "Nov 30 · 2:15 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend Question Period.",
+    "state": "next"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/11/26/friday-november-27-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/11/29/monday-november-30-2026"
   },
   "updated_from": [
-   "2026-11-24",
    "2026-11-25",
    "2026-11-26",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-30"
   ]
  },
  "lobbying": {
