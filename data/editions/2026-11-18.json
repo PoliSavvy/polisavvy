@@ -191,18 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Nov 25 · 10:00 a.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will attend the National Caucus meeting.",
-    "state": "done"
-   },
-   {
-    "when": "Nov 25 · 2:15 p.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will attend Question Period.",
-    "state": "done"
-   },
-   {
     "when": "Nov 26 · 3:00 p.m.",
     "where": "Regina, Saskatchewan",
     "what": "The Prime Minister will meet with the Premier of Saskatchewan, Scott Moe.",
@@ -230,19 +218,31 @@
     "when": "Nov 30 · 2:15 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend Question Period.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 1 · 10:30 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will chair the Cabinet meeting.",
+    "state": "next"
+   },
+   {
+    "when": "Dec 1 · 2:35 p.m.",
+    "where": "Kitchener, Ontario",
+    "what": "The Prime Minister will visit a local community centre to highlight Budget 2026 investments in sport.",
     "state": "next"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/11/29/monday-november-30-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/11/30/tuesday-december-1-2026"
   },
   "updated_from": [
-   "2026-11-25",
    "2026-11-26",
    "2026-11-27",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ]
  },
  "lobbying": {
