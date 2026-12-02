@@ -191,24 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Nov 26 · 3:00 p.m.",
-    "where": "Regina, Saskatchewan",
-    "what": "The Prime Minister will meet with the Premier of Saskatchewan, Scott Moe.",
-    "state": "done"
-   },
-   {
-    "when": "Nov 26 · 6:30 p.m.",
-    "where": "Whitehorse, Yukon",
-    "what": "The Prime Minister will meet with the Premier of Yukon, Currie Dixon.",
-    "state": "done"
-   },
-   {
-    "when": "Nov 26 · 7:15 p.m.",
-    "where": "Whitehorse, Yukon",
-    "what": "The Prime Minister will meet with First Nations leadership.",
-    "state": "done"
-   },
-   {
     "when": "Nov 27 · 1:00 p.m.",
     "where": "Yellowknife, Northwest Territories",
     "what": "The Prime Minister will announce a major new initiative that will connect and transform Canada’s North. He will be joined by the Premier of the Northwest Territories, R.J. Simpson.",
@@ -218,31 +200,43 @@
     "when": "Nov 30 · 2:15 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend Question Period.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 1 · 10:30 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will chair the Cabinet meeting.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 1 · 2:35 p.m.",
     "where": "Kitchener, Ontario",
     "what": "The Prime Minister will visit a local community centre to highlight Budget 2026 investments in sport.",
-    "state": "next"
+    "state": "done"
+   },
+   {
+    "when": "Dec 2 · 10:00 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend the National Caucus meeting.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 2 · 2:15 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend Question Period.",
+    "state": "now"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/11/30/tuesday-december-1-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/01/wednesday-december-2-2026"
   },
   "updated_from": [
-   "2026-11-26",
    "2026-11-27",
    "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ]
  },
  "lobbying": {
