@@ -191,12 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Nov 27 · 1:00 p.m.",
-    "where": "Yellowknife, Northwest Territories",
-    "what": "The Prime Minister will announce a major new initiative that will connect and transform Canada’s North. He will be joined by the Premier of the Northwest Territories, R.J. Simpson.",
-    "state": "done"
-   },
-   {
     "when": "Nov 30 · 2:15 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend Question Period.",
@@ -218,25 +212,37 @@
     "when": "Dec 2 · 10:00 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus meeting.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 2 · 2:15 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend Question Period.",
+    "state": "done"
+   },
+   {
+    "when": "Dec 3 · 10:30 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will tour an energy centre to mark the release of Canada’s climate agenda.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 3 · 1:00 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will meet with the Federation of Canadian Municipalities’ Big City Mayors’ Caucus.",
     "state": "now"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/01/wednesday-december-2-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/02/thursday-december-3-2026"
   },
   "updated_from": [
-   "2026-11-27",
    "2026-11-30",
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ]
  },
  "lobbying": {
