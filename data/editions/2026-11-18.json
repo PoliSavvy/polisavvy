@@ -191,12 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Nov 30 · 2:15 p.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will attend Question Period.",
-    "state": "done"
-   },
-   {
     "when": "Dec 1 · 10:30 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will chair the Cabinet meeting.",
@@ -237,18 +231,36 @@
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will hold a media availability.",
     "state": "done"
+   },
+   {
+    "when": "Dec 7 · 9:15 a.m.",
+    "where": "Greater Toronto Area, Ontario",
+    "what": "The Prime Minister will host a joint First Ministers’ Meeting with Inuit leaders.",
+    "state": "next"
+   },
+   {
+    "when": "Dec 7 · 2:50 p.m.",
+    "where": "Greater Toronto Area, Ontario",
+    "what": "The Prime Minister will hold a media availability. He will be joined by the President of Inuit Tapiriit Kanatami, Natan Obed.",
+    "state": "next"
+   },
+   {
+    "when": "Dec 7 · 6:30 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend and deliver remarks at a Hanukkah celebration.",
+    "state": "next"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/03/update-thursday-december-3-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/06/monday-december-7-2026"
   },
   "updated_from": [
-   "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-07"
   ]
  },
  "lobbying": {
