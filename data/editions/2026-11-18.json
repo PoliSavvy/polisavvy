@@ -212,36 +212,55 @@
     "when": "Dec 7 · 9:15 a.m.",
     "where": "Greater Toronto Area, Ontario",
     "what": "The Prime Minister will host a joint First Ministers’ Meeting with Inuit leaders.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 7 · 2:50 p.m.",
     "where": "Greater Toronto Area, Ontario",
     "what": "The Prime Minister will hold a media availability. He will be joined by the President of Inuit Tapiriit Kanatami, Natan Obed.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 7 · 6:30 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend and deliver remarks at a Hanukkah celebration.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 8 · 10:30 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will chair the Cabinet meeting.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 9 · 10:00 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend the National Caucus meeting.",
+    "state": "next"
+   },
+   {
+    "when": "Dec 9 · 2:15 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend Question Period.",
+    "state": "next"
+   },
+   {
+    "when": "Dec 9 · 7:20 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will attend the National Caucus holiday party and deliver remarks.",
     "state": "next"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/07/tuesday-december-8-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/08/wednesday-december-9-2026"
   },
   "updated_from": [
    "2026-12-03",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-09"
   ]
  },
  "lobbying": {
