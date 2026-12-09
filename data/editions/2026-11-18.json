@@ -230,25 +230,25 @@
     "when": "Dec 8 · 10:30 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will chair the Cabinet meeting.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 9 · 10:00 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus meeting.",
-    "state": "next"
+    "state": "now"
    },
    {
     "when": "Dec 9 · 2:15 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend Question Period.",
-    "state": "next"
+    "state": "now"
    },
    {
     "when": "Dec 9 · 7:20 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus holiday party and deliver remarks.",
-    "state": "next"
+    "state": "now"
    }
   ],
   "good_to_know": null,
