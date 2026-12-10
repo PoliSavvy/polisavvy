@@ -191,24 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Dec 3 · 10:30 a.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will tour an energy centre to mark the release of Canada’s climate agenda.",
-    "state": "done"
-   },
-   {
-    "when": "Dec 3 · 1:00 p.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will meet with the Federation of Canadian Municipalities’ Big City Mayors’ Caucus.",
-    "state": "done"
-   },
-   {
-    "when": "Dec 3 · 4:00 p.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will hold a media availability.",
-    "state": "done"
-   },
-   {
     "when": "Dec 7 · 9:15 a.m.",
     "where": "Greater Toronto Area, Ontario",
     "what": "The Prime Minister will host a joint First Ministers’ Meeting with Inuit leaders.",
@@ -245,22 +227,34 @@
     "state": "now"
    },
    {
+    "when": "Dec 9 · 3:30 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will make a statement in the House of Commons.",
+    "state": "now"
+   },
+   {
     "when": "Dec 9 · 7:20 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus holiday party and deliver remarks.",
     "state": "now"
+   },
+   {
+    "when": "Dec 10 · 10:05 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will announce a new strategy to strengthen Canada’s strategic autonomy and protect Canadians.",
+    "state": "next"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/08/wednesday-december-9-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/09/thursday-december-10-2026"
   },
   "updated_from": [
-   "2026-12-03",
    "2026-12-07",
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ]
  },
  "lobbying": {
