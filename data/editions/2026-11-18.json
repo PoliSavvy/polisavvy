@@ -218,31 +218,31 @@
     "when": "Dec 9 · 10:00 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus meeting.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 9 · 2:15 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend Question Period.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 9 · 3:30 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will make a statement in the House of Commons.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 9 · 7:20 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus holiday party and deliver remarks.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 10 · 10:05 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will announce a new strategy to strengthen Canada’s strategic autonomy and protect Canadians.",
-    "state": "next"
+    "state": "done"
    }
   ],
   "good_to_know": null,
