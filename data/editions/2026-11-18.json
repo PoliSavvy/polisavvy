@@ -191,24 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Dec 7 · 9:15 a.m.",
-    "where": "Greater Toronto Area, Ontario",
-    "what": "The Prime Minister will host a joint First Ministers’ Meeting with Inuit leaders.",
-    "state": "done"
-   },
-   {
-    "when": "Dec 7 · 2:50 p.m.",
-    "where": "Greater Toronto Area, Ontario",
-    "what": "The Prime Minister will hold a media availability. He will be joined by the President of Inuit Tapiriit Kanatami, Natan Obed.",
-    "state": "done"
-   },
-   {
-    "when": "Dec 7 · 6:30 p.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will attend and deliver remarks at a Hanukkah celebration.",
-    "state": "done"
-   },
-   {
     "when": "Dec 8 · 10:30 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will chair the Cabinet meeting.",
@@ -243,18 +225,54 @@
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will announce a new strategy to strengthen Canada’s strategic autonomy and protect Canadians.",
     "state": "done"
+   },
+   {
+    "when": "Dec 12 · 2:25 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will participate in a welcoming ceremony with military honours for the Prime Minister of India, Narendra Modi.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 12 · 2:50 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will greet the Prime Minister of India, Narendra Modi.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 12 · 2:55 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will participate in a parliamentary welcoming ceremony for the Prime Minister of India, Narendra Modi.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 12 · 3:00 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will meet with the Prime Minister of India, Narendra Modi.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 12 · 4:30 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will deliver remarks with the Prime Minister of India, Narendra Modi.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 12 · 7:00 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will host a dinner with the Governor General, Her Excellency the Right Honourable Louise Arbour, in honour of the Prime Minister of India, Narendra Modi.",
+    "state": "now"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/09/thursday-december-10-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/11/saturday-december-12-2026"
   },
   "updated_from": [
-   "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-12"
   ]
  },
  "lobbying": {
