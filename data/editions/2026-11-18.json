@@ -191,12 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Dec 8 · 10:30 a.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will chair the Cabinet meeting.",
-    "state": "done"
-   },
-   {
     "when": "Dec 9 · 10:00 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will attend the National Caucus meeting.",
@@ -230,49 +224,67 @@
     "when": "Dec 12 · 2:25 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will participate in a welcoming ceremony with military honours for the Prime Minister of India, Narendra Modi.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 12 · 2:50 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will greet the Prime Minister of India, Narendra Modi.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 12 · 2:55 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will participate in a parliamentary welcoming ceremony for the Prime Minister of India, Narendra Modi.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 12 · 3:00 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will meet with the Prime Minister of India, Narendra Modi.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 12 · 4:30 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will deliver remarks with the Prime Minister of India, Narendra Modi.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 12 · 7:00 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will host a dinner with the Governor General, Her Excellency the Right Honourable Louise Arbour, in honour of the Prime Minister of India, Narendra Modi.",
+    "state": "done"
+   },
+   {
+    "when": "Dec 13 · 8:30 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will depart for Miami, United States of America.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 13 · 12:35 p.m.",
+    "where": "Miami, United States of America",
+    "what": "The Prime Minister will arrive in Miami, United States of America.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 13 · 1:50 p.m.",
+    "where": "Miami, United States of America",
+    "what": "The Prime Minister will participate in a fireside discussion hosted by Business Roundtable.",
     "state": "now"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/11/saturday-december-12-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/12/sunday-december-13-2026"
   },
   "updated_from": [
-   "2026-12-08",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ]
  },
  "lobbying": {
