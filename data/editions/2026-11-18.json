@@ -191,12 +191,6 @@
   "intro": "This is copied from the itinerary the Prime Minister's Office posts each day. Times are local to where he is.",
   "timeline": [
    {
-    "when": "Dec 10 · 10:05 a.m.",
-    "where": "National Capital Region, Canada",
-    "what": "The Prime Minister will announce a new strategy to strengthen Canada’s strategic autonomy and protect Canadians.",
-    "state": "done"
-   },
-   {
     "when": "Dec 12 · 2:25 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will participate in a welcoming ceremony with military honours for the Prime Minister of India, Narendra Modi.",
@@ -236,79 +230,121 @@
     "when": "Dec 13 · 8:30 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will depart for Miami, United States of America.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 13 · 12:35 p.m.",
     "where": "Miami, United States of America",
     "what": "The Prime Minister will arrive in Miami, United States of America.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 13 · 1:50 p.m.",
     "where": "Miami, United States of America",
     "what": "The Prime Minister will participate in a fireside discussion hosted by Business Roundtable.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 9:10 a.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will arrive at the 2026 G20 Leaders’ Summit.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 10:00 a.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will participate in the G20 family photo.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 10:30 a.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will attend the G20 Working Session 1.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 1:00 p.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will attend a G20 Leaders’ working luncheon.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 2:40 p.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will meet with the Prime Minister of Australia, Anthony Albanese, and the Prime Minister of India, Narendra Modi.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 3:30 p.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will meet with the President of the European Council, António Costa, and the President of the European Commission, Ursula von der Leyen.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 4:10 p.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will meet with the Chancellor of Germany, Friedrich Merz.",
-    "state": "next"
+    "state": "done"
    },
    {
     "when": "Dec 14 · 6:35 p.m.",
     "where": "Doral, United States of America",
     "what": "The Prime Minister will attend the G20 Leaders’ reception and dinner hosted by the President of the United States of America, Donald J. Trump.",
-    "state": "next"
+    "state": "done"
+   },
+   {
+    "when": "Dec 15 · 8:30 a.m.",
+    "where": "Doral, United States of America",
+    "what": "The Prime Minister will hold a brief media availability.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 15 · 9:15 a.m.",
+    "where": "Doral, United States of America",
+    "what": "The Prime Minister will meet with the President of Brazil, Luiz Inácio Lula da Silva, and the President of Mexico, Claudia Sheinbaum.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 15 · 10:00 a.m.",
+    "where": "Doral, United States of America",
+    "what": "The Prime Minister will attend the G20 Working Session 2.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 15 · 12:30 p.m.",
+    "where": "Doral, United States of America",
+    "what": "The Prime Minister will meet with the President of the Republic of Korea, Lee Jae Myung.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 15 · 1:00 p.m.",
+    "where": "Doral, United States of America",
+    "what": "The Prime Minister will attend the G20 Working Luncheon Session 3 and the G20 Closing Session.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 15 · 4:30 p.m.",
+    "where": "Doral, United States of America",
+    "what": "The Prime Minister will depart for Ottawa, Canada.",
+    "state": "now"
+   },
+   {
+    "when": "Dec 15 · 8:00 p.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will arrive in Ottawa, Canada.",
+    "state": "now"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/13/monday-december-14-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/14/tuesday-december-15-2026"
   },
   "updated_from": [
-   "2026-12-10",
    "2026-12-12",
    "2026-12-13",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ]
  },
  "lobbying": {
