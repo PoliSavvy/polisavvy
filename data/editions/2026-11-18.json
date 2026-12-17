@@ -219,15 +219,22 @@
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will host a dinner in honour of the Prime Minister of Singapore, Lawrence Wong.",
     "state": "now"
+   },
+   {
+    "when": "Dec 17 · 10:00 a.m.",
+    "where": "National Capital Region, Canada",
+    "what": "The Prime Minister will participate in a fireside discussion alongside the Prime Minister of Singapore, Lawrence Wong, hosted by the Asia Pacific Foundation of Canada.",
+    "state": "next"
    }
   ],
   "good_to_know": null,
   "source": {
    "label": "See the PM's official daily itinerary",
-   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/15/wednesday-december-16-2026"
+   "url": "https://www.pm.gc.ca/en/news/media-advisories/2026/12/16/thursday-december-17-2026"
   },
   "updated_from": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ]
  },
  "lobbying": {
