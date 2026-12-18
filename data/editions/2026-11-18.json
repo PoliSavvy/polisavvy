@@ -224,13 +224,13 @@
     "when": "Dec 17 · 10:00 a.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will participate in a fireside discussion alongside the Prime Minister of Singapore, Lawrence Wong, hosted by the Asia Pacific Foundation of Canada.",
-    "state": "now"
+    "state": "done"
    },
    {
     "when": "Dec 18 · 2:50 p.m.",
     "where": "National Capital Region, Canada",
     "what": "The Prime Minister will visit a Toy Mountain event at a local fire station with Salvation Army volunteers.",
-    "state": "next"
+    "state": "now"
    }
   ],
   "good_to_know": null,
